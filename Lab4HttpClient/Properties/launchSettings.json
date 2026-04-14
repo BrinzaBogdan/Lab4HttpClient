@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Lab4HttpClient": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
